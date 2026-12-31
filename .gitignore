@@ -1,0 +1,8 @@
+*.iso
+*.xdelta
+*.exe
+dist/
+test/
+release.json
+README.tmpl
+make_docs.py
